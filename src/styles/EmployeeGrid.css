@@ -1,0 +1,154 @@
+.grid-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.grid-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border);
+  background: var(--card-bg);
+  gap: 12px;
+}
+
+.grid-toolbar-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.grid-toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  position: absolute;
+  left: 10px;
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  pointer-events: none;
+  line-height: 1;
+}
+
+.search-input {
+  background: var(--input-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 32px 8px 32px;
+  font-size: 0.83rem;
+  color: var(--text-primary);
+  width: 260px;
+  outline: none;
+  font-family: inherit;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-input::placeholder {
+  color: var(--text-muted);
+}
+
+.search-input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+.search-clear {
+  position: absolute;
+  right: 8px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text-muted);
+  font-size: 0.7rem;
+  padding: 2px 4px;
+  border-radius: 4px;
+  line-height: 1;
+}
+
+.search-clear:hover {
+  color: var(--text-primary);
+  background: var(--hover-bg);
+}
+
+.row-count {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--tag-bg);
+  padding: 4px 10px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+}
+
+.toolbar-btn {
+  background: var(--input-bg);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  padding: 7px 14px;
+  border-radius: 8px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.15s ease;
+}
+
+.toolbar-btn:hover {
+  background: var(--hover-bg);
+  color: var(--text-primary);
+  border-color: #6366f1;
+}
+
+.ag-grid-container {
+  height: 640px;
+  width: 100%;
+}
+
+/* AG Grid theme overrides */
+.ag-theme-quartz-dark {
+  --ag-background-color: var(--card-bg);
+  --ag-header-background-color: var(--sidebar-bg);
+  --ag-odd-row-background-color: var(--row-alt-bg);
+  --ag-row-hover-color: var(--hover-bg);
+  --ag-border-color: var(--border);
+  --ag-header-foreground-color: var(--text-muted);
+  --ag-foreground-color: var(--text-primary);
+  --ag-font-family: 'DM Sans', sans-serif;
+  --ag-font-size: 13px;
+  --ag-cell-horizontal-padding: 14px;
+  --ag-row-border-color: var(--border);
+  --ag-selected-row-background-color: rgba(99, 102, 241, 0.08);
+  --ag-range-selection-border-color: #6366f1;
+  --ag-input-focus-border-color: #6366f1;
+  --ag-pagination-button-color: var(--text-muted);
+  --ag-pagination-button-active-color: #6366f1;
+}
+
+.ag-theme-quartz-dark .ag-header-cell-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+
+.ag-theme-quartz-dark .ag-paging-panel {
+  border-top: 1px solid var(--border);
+  padding: 10px 18px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
